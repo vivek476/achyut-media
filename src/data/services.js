@@ -3,10 +3,10 @@ export const services = [
   {
     id: 'cinematic-videos-ad-films',
     icon: 'video',
-    title: 'Cinematic Videos & Ad Films',
-    short: 'Cinematic video production, promotional ads and brand storytelling.',
+    title: 'Cinematic Video Editing & Ad Films',
+    short: 'Cinematic video editing, promotional ads and brand storytelling.',
     description:
-      'Professional cinematic video production, promotional advertisements, commercial films and brand storytelling.',
+      'Professional cinematic video editing, promotional advertisements, commercial films and brand storytelling.',
     highlights: ['Promotional advertisements', 'Commercial and brand films', 'Story-led cinematic production'],
   },
   {
@@ -45,12 +45,12 @@ export const services = [
     highlights: ['Instagram Reels', 'Promotional videos and creatives', 'Brand promotion content'],
   },
   {
-    id: 'photography-videography',
-    icon: 'camera',
-    title: 'Photography & Videography',
-    short: 'Photography, cinematic videography and event coverage.',
+    id: 'social-media-management-seo',
+    icon: 'megaphone',
+    title: 'Social Media Management & SEO',
+    short: 'Social media management, digital marketing and search engine optimization.',
     description:
-      'Professional photography, cinematic videography, event coverage and visual storytelling.',
-    highlights: ['Professional photography', 'Cinematic videography', 'Event coverage'],
+      'Social media account management, content planning, brand growth and search engine optimization (SEO).',
+    highlights: ['Social media account management', 'Content planning and brand growth', 'Search engine optimization'],
   },
-]
+];
